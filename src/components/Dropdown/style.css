@@ -1,0 +1,14 @@
+.select-form {
+    border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid #4A4949;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    padding: 8px 16px;
+}
+
+option {
+    color: black;
+}
